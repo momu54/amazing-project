@@ -1,0 +1,11 @@
+.a {
+    width: 180px;
+    height: 90px;
+    border: 2px solid;
+    justify-content: center;
+
+}
+
+.b {
+    display: flex;
+}
